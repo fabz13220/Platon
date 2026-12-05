@@ -1,0 +1,11 @@
+{"speed":1.06,"head":{"name":"Maman ❤️","av":"M","c":"#22c3e6","sub":"en ligne"},"beats":[
+{"say":"Tu dis à ta mère que tu te couches tôt ce soir.","cap":"TU DIS À TA MÈRE QUE TU TE *COUCHES TÔT*","glow":"#22c3e6","hl":"#13a37a","pause":0.2,
+ "ev":[{"at":-9,"in":"Tu rentres à quelle heure ?"},{"at":0.8,"out":"je dors chez Hugo, on se couche tôt 😴"},{"at":2.0,"in":"D'accord mon chéri, bonne nuit ❤️"}]},
+{"say":"Trois heures du matin. Tu postes une story.","cap":"3H DU MAT. TU POSTES *UNE STORY*","glow":"#7b2bff","hl":"#7b2bff","pause":0.2,"ev":[{"at":1.2,"notif":"Maman a réagi à ta story","body":"🙂","dur":2.4}]},
+{"say":"T'avais oublié qu'elle te suit depuis un mois.","cap":"ELLE TE SUIT *DEPUIS UN MOIS*","glow":"#ff9a4a","hl":"#ff7a1a","pause":0.2,"ev":[{"at":0.3,"shake":true,"hhl":true}]},
+{"say":"C'est ça, se coucher tôt ?","cap":"« C'EST ÇA, SE COUCHER TÔT ? »","glow":"#ff2d8a","flash":true,"pause":0.4,"ev":[{"at":0.0,"in":"C'est ça, se coucher tôt ? 🙂"}]},
+{"say":"Et là... elle écrit encore.","cap":"ET LÀ… ELLE *ÉCRIT ENCORE*","glow":"#7b2bff","hl":"#7b2bff","duck":true,"pause":1.4,"ev":[{"at":0.9,"typing":"Maman écrit…"}]},
+{"say":"Mets un pull, il fait quatre degrés.","cap":"« METS UN PULL, IL FAIT 4 DEGRÉS »","glow":"#22c3e6","hl":"#13a37a","pause":0.3,"ev":[{"at":0.0,"in":"Et mets un pull, il fait 4 degrés"}]},
+{"say":"Même grillé, elle pense au pull.","cap":"MÊME GRILLÉ, ELLE PENSE *AU PULL*","glow":"#ff2d8a","pause":0.3},
+{"say":"Ta mère t'a déjà grillé ? Raconte en commentaire.","cap":"ELLE T'A DÉJÀ GRILLÉ ? *RACONTE* 👇","glow":"#22c3e6","hl":"#13a37a"}
+]}
