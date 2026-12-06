@@ -1,0 +1,11 @@
+{"speed":1.06,"head":{"name":"Léa 🌸","av":"L","c":"#ff2d8a","sub":"en ligne"},"beats":[
+{"say":"Tu fais une capture de ta conv pour demander l'avis de ton pote.","cap":"TU FAIS UNE CAPTURE POUR *DEMANDER L'AVIS* DE TON POTE","glow":"#ff2d8a","pause":0.2,
+ "ev":[{"at":-9,"in":"on se voit samedi ? 😊"},{"at":-8,"in":"j'ai trop hâte"},{"at":1.4,"out":"📷 Capture d'écran"},{"at":2.4,"out":"elle répond trop vite non ? 😬"}]},
+{"say":"Sauf que tu l'envoies... à elle.","cap":"SAUF QUE TU L'ENVOIES… *À ELLE*","glow":"#7b2bff","hl":"#7b2bff","pause":0.2,"ev":[{"at":1.1,"shake":true,"hhl":true}]},
+{"say":"Tu cherches comment supprimer. Trop tard.","cap":"TU CHERCHES COMMENT SUPPRIMER. *TROP TARD*","glow":"#ff9a4a","hl":"#ff7a1a","pause":0.2,"ev":[{"at":1.6,"seen":"Vu"}]},
+{"say":"Vu.","cap":"*VU.*","glow":"#22c3e6","hl":"#13a37a","flash":true,"pause":0.4},
+{"say":"Elle écrit.","cap":"ELLE *ÉCRIT…*","glow":"#7b2bff","hl":"#7b2bff","duck":true,"pause":1.6,"ev":[{"at":0.5,"typing":"Léa écrit…"}]},
+{"say":"Je peux ralentir si tu veux.","cap":"« JE PEUX RALENTIR SI TU VEUX 🙂 »","glow":"#ff2d8a","pause":0.3,"ev":[{"at":0.0,"in":"je peux ralentir si tu veux 🙂"}]},
+{"say":"Elle a mis trois jours à répondre au suivant.","cap":"LE SUIVANT : *3 JOURS* POUR RÉPONDRE","glow":"#ff2d8a","pause":0.3},
+{"say":"T'as déjà envoyé une capture à la mauvaise personne ? Raconte.","cap":"T'AS DÉJÀ FAIT ÇA ? *RACONTE* 👇","glow":"#7b2bff","hl":"#7b2bff"}
+]}
