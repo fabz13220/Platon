@@ -107,3 +107,4 @@ STORY : on n'a jamais fini la partie
 GROUPE mauvais groupe : le petit 🙂 c'est le pire
 MAMAN story grillé : même grillé, elle pense au pull
 CAPTURE mauvaise personne : je peux ralentir si tu veux
+RETARD j'arrive dans 5 min : 5 min = 1h30

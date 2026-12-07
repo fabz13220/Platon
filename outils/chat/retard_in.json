@@ -1,0 +1,11 @@
+{"speed":1.08,"head":{"name":"Karim 🐢","av":"K","c":"#ff9a4a","sub":"en ligne"},"beats":[
+{"say":"Le pote qui dit : j'arrive dans cinq minutes.","cap":"LE POTE QUI DIT *« J'ARRIVE DANS 5 MIN »*","glow":"#ff9a4a","hl":"#ff7a1a","pause":0.2,
+ "ev":[{"at":-9,"out":"t'es où ? on t'attend"},{"at":1.3,"in":"j'arrive dans 5 min 🏃"}]},
+{"say":"Vingt heures trente.","cap":"*20H30.*","glow":"#7b2bff","hl":"#7b2bff","pause":0.2,"ev":[{"at":0.3,"in":"je pars là"}]},
+{"say":"Vingt-et-une heures.","cap":"*21H00.*","glow":"#22c3e6","hl":"#13a37a","pause":0.2,"ev":[{"at":0.3,"in":"je suis en route"}]},
+{"say":"Vingt-et-une heures trente.","cap":"*21H30.*","glow":"#ff2d8a","pause":0.2,"ev":[{"at":0.3,"in":"presque là"},{"at":0.9,"out":"t'es où exactement ?"}]},
+{"say":"Il écrit.","cap":"IL *ÉCRIT…*","glow":"#7b2bff","hl":"#7b2bff","duck":true,"pause":1.4,"ev":[{"at":0.4,"typing":"Karim écrit…"}]},
+{"say":"Je sors de la douche.","cap":"« JE SORS DE LA DOUCHE »","glow":"#ff2d8a","flash":true,"pause":0.3,"ev":[{"at":0.0,"in":"je sors de la douche 🚿"},{"at":0.4,"shake":true}]},
+{"say":"Cinq minutes, c'était depuis le début une heure et demie.","cap":"5 MIN = *1H30*","glow":"#ff9a4a","hl":"#ff7a1a","pause":0.3},
+{"say":"Tague le pote qui fait ça.","cap":"TAGUE *CELUI QUI FAIT ÇA* 👇","glow":"#7b2bff","hl":"#7b2bff"}
+]}
