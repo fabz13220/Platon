@@ -1,0 +1,11 @@
+{"speed":1.08,"head":{"name":"Les vrais 🔥","av":"🔥","c":"#7b2bff","sub":"Inès, Karim, Hugo et 3 autres"},"beats":[
+{"say":"Tu demandes au groupe : on fait quoi samedi ?","cap":"« ON FAIT QUOI SAMEDI ? »","glow":"#7b2bff","hl":"#7b2bff","pause":0.2,
+ "ev":[{"at":-9,"in":"trop bien hier soir 😂","who":"Inès"},{"at":1.0,"out":"on fait quoi samedi ?"}]},
+{"say":"Une heure plus tard. Zéro réponse.","cap":"1H PLUS TARD. *ZÉRO RÉPONSE*","glow":"#22c3e6","hl":"#13a37a","pause":0.2,"ev":[{"at":0.6,"seen":"Vu par 6"}]},
+{"say":"Tu postes une photo de toi au réveil, pour rigoler.","cap":"TU POSTES UNE PHOTO *AU RÉVEIL*","glow":"#ff9a4a","hl":"#ff7a1a","pause":0.2,"ev":[{"at":0.9,"out":"📷 Photo"}]},
+{"say":"Huit secondes.","cap":"*8 SECONDES.*","glow":"#ff2d8a","flash":true,"pause":0.1,"ev":[{"at":0.1,"in":"MDRRRR 💀","who":"Karim"}]},
+{"say":"Tout le monde se réveille.","cap":"TOUT LE MONDE *SE RÉVEILLE*","glow":"#ff2d8a","pause":0.3,"ev":[{"at":0.1,"in":"je l'enregistre 📸","who":"Hugo"},{"at":0.6,"in":"fond d'écran direct","who":"Inès"},{"at":1.1,"shake":true}]},
+{"say":"Et samedi alors ?","cap":"ET SAMEDI ALORS ?","glow":"#7b2bff","hl":"#7b2bff","duck":true,"pause":1.2,"ev":[{"at":0.3,"out":"et pour samedi alors ?"},{"at":1.4,"seen":"Vu par 6"}]},
+{"say":"Vu par six.","cap":"*VU PAR 6.*","glow":"#22c3e6","hl":"#13a37a","pause":0.3},
+{"say":"Ton groupe aussi ? Tague-les.","cap":"TON GROUPE AUSSI ? *TAGUE-LES* 👇","glow":"#7b2bff","hl":"#7b2bff"}
+]}
