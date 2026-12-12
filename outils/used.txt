@@ -110,3 +110,4 @@ CAPTURE mauvaise personne : je peux ralentir si tu veux
 RETARD j'arrive dans 5 min : 5 min = 1h30
 GROUPE photo réveil : et samedi alors ? vu par 6
 RENTRER 5 étapes : t'es le dernier debout
+SOIRÉE JEUX 5 personnes : moi je joue pas, il crie le plus

@@ -27,7 +27,7 @@ function render(t,src){
  let i=S.beats.findIndex(b=>t>=b.t0&&t<b.t1);if(i<0)i=S.beats.length-1;const b=S.beats[i],lt=t-b.t0,D=b.t1-b.t0;
  if(i!==built)build(i);
  const ws=[...document.querySelectorAll('#cap .w')],gap=b.gap||0.17;
- ws.forEach((w,k)=>{const p=C((lt-k*gap)/0.12);w.style.opacity=p;w.style.transform=`translateY(${(1-eo(p))*24}px)`});
+ ws.forEach((w,k)=>{const p=b.instant?1:C((lt-k*gap)/0.12);w.style.opacity=p;w.style.transform=`translateY(${(1-eo(p))*24}px)`});
  document.getElementById('cap').classList.toggle('big',!b.clip&&!b.end);document.getElementById('ph').style.display=b.clip?'block':'none';const N=document.getElementById('num');N.textContent=b.num||'';N.style.opacity=b.num?C(lt/0.2)*0.9:0;N.style.transform=`scale(${1.15-0.15*eo(C(lt/0.3))})`;
  const im=document.getElementById('im');if(src&&im.getAttribute('src')!==src)im.src=src;
  const z=b.zoom||[1,1.06],f=b.focus||[50,50];const s=z[0]+(z[1]-z[0])*eo(C(lt/D));
