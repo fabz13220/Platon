@@ -1,0 +1,9 @@
+{"speed":1.08,"beats":[
+{"say":"Ce que tes potes disent... et ce que ça veut vraiment dire.","cap":"CE QUE TES POTES DISENT… *ET CE QUE ÇA VEUT DIRE*","glow":"#7b2bff","hl":"#7b2bff","pause":0.25,"instant":true},
+{"say":"Je suis en bas. Traduction : elle sort de la douche.","cap":"« JE SUIS EN BAS » = ELLE SORT DE LA *DOUCHE*","num":"1","glow":"#22c3e6","hl":"#13a37a"},
+{"say":"Je suis pas fatigué. Il dort sur le canapé à minuit.","cap":"« PAS FATIGUÉ » = IL DORT SUR LE *CANAPÉ* À MINUIT","num":"2","glow":"#ff9a4a","hl":"#ff7a1a"},
+{"say":"Je connais un raccourci. Quarante minutes de marche.","cap":"« JE CONNAIS UN RACCOURCI » = *40 MIN* DE MARCHE","num":"3","glow":"#ff2d8a"},
+{"say":"Envoie les photos. Elle va supprimer toutes celles où elle est mal.","cap":"« ENVOIE LES PHOTOS » = ELLE VA *TOUT TRIER*","num":"4","glow":"#7b2bff","hl":"#7b2bff"},
+{"say":"Et : on se capte vite. Traduction : jamais.","cap":"« ON SE CAPTE VITE » = *JAMAIS*","num":"5","glow":"#22c3e6","hl":"#13a37a","pause":0.3},
+{"say":"Laquelle tu sors le plus ? Sois honnête.","cap":"LAQUELLE TU SORS LE PLUS ? *SOIS HONNÊTE* 👇","glow":"#ff2d8a"}
+]}
