@@ -1,0 +1,9 @@
+{"speed":1.08,"beats":[
+{"say":"Au repas de Noël, tu vas forcément croiser ces cinq personnes.","cap":"AU REPAS DE NOËL, TU VAS CROISER *CES 5 PERSONNES*","glow":"#ff2d8a","pause":0.25,"instant":true},
+{"say":"L'oncle qui demande : alors, les études, ça avance ? Tous les ans. La même question.","cap":"« ALORS, LES ÉTUDES ? » *TOUS LES ANS*","num":"1","glow":"#22c3e6","hl":"#13a37a"},
+{"say":"La tante qui te dit : t'as grandi. Tu as vingt-deux ans.","cap":"« T'AS GRANDI. » T'AS *22 ANS*","num":"2","glow":"#ff9a4a","hl":"#ff7a1a"},
+{"say":"Celle qui demande devant tout le monde si t'as quelqu'un.","cap":"« ET T'AS QUELQU'UN ? » *DEVANT TOUT LE MONDE*","num":"3","glow":"#7b2bff","hl":"#7b2bff"},
+{"say":"Le cousin sur son téléphone pendant tout le repas. Ah non. C'est toi.","cap":"LE COUSIN SUR SON TÉL… *AH NON, C'EST TOI*","num":"4","glow":"#22c3e6","hl":"#13a37a"},
+{"say":"Et celui qui propose un jeu à minuit... et c'est le meilleur moment de la soirée.","cap":"CELUI QUI LANCE UN JEU À MINUIT… *MEILLEUR MOMENT*","num":"5","glow":"#ff2d8a","pause":0.3},
+{"say":"Tague ton cousin. Il sait.","cap":"TAGUE TON COUSIN. *IL SAIT* 👇","glow":"#ff9a4a","hl":"#ff2d8a"}
+]}
