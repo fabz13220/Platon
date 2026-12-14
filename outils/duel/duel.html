@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:U;src:url(file:///home/claude/fonts/package/files/unbounded-latin-900-normal.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(file:///home/claude/fonts/inter/package/files/inter-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b0b1e}
+#bg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+#dim{position:absolute;inset:0;background:#000;opacity:0}
+#cap{position:absolute;top:250px;left:60px;right:60px;text-align:center;font-family:U;color:#fff;font-size:76px;line-height:1.15;text-transform:uppercase;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap .hl{background:#20d98a;color:#08131c;padding:0 16px;border-radius:14px}
+#sub{position:absolute;top:560px;left:80px;right:80px;text-align:center;font-family:I;font-weight:800;color:#fff;font-size:46px;opacity:.92}
+#ms{position:absolute;top:1170px;left:0;right:0;text-align:center;font-family:U;font-size:150px;color:#08131c}
+#rate{position:absolute;top:1360px;left:0;right:0;text-align:center;font-family:I;font-weight:800;font-size:56px;color:#08131c}
+#tag{position:absolute;bottom:230px;left:0;right:0;text-align:center;font-family:I;font-weight:800;font-size:44px;color:#fff;opacity:0}
+#round{position:absolute;top:140px;left:0;right:0;text-align:center;font-family:U;font-size:48px;color:#fff;opacity:.85}
+</style></head><body><img id="bg"><div id="dim"></div><div id="round"></div><div id="cap"></div><div id="sub"></div><div id="ms"></div><div id="rate"></div><div id="tag">Duel réflexe · BLIZ</div>
+<script>
+const $=id=>document.getElementById(id);
+window.render=(st)=>{ // st: {bg,dim,round,cap,sub,ms,rate,tag}
+ if($('bg').getAttribute('src')!==st.bg)$('bg').src=st.bg;
+ $('dim').style.opacity=st.dim||0;$('round').textContent=st.round||'';
+ $('cap').innerHTML=(st.cap||'').replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>');
+ $('sub').textContent=st.sub||'';$('ms').textContent=st.ms||'';$('rate').textContent=st.rate||'';$('tag').style.opacity=st.tag?1:0;
+ return new Promise(r=>{if($('bg').complete)r();else $('bg').onload=r});};
+</script></body></html>

@@ -146,3 +146,6 @@ Moteur : outils/chat/ (chat.html + render_chat.py). Écran de messagerie animé 
 Script : groupe_in.json (exemple). Chaîne : tts/voice_beats.py in.json out.json voix.wav, post-traitement (t0=0, music 0.14, nbsp), puis render_chat.py out.json vidéo.mp4. Polices : Unbounded + Inter (npm pack @fontsource/inter@5 dans /home/claude/fonts/inter).
 Champs d'un beat : say, cap, glow, hl, pause, duck, flash, ev:[{at, out|in(+who)|seen|typing|notif(+body,dur)|shake|hhl|head}]. at négatif = message déjà là au début.
 Pré-remplir la conversation pour qu'elle ait l'air réelle dès la 1re image.
+
+## FORMAT « DÉFI JOUABLE » (14-12, remplace texte + voix)
+Fabio (14-12) : « pas de hook, on comprend pas que c'est un jeu ». Chaque vidéo = un vrai jeu de BLIZ (écrans tirés de /mnt/project-files/matiere-premiere/9x16/par-jeu/) auquel le spectateur joue sur la vidéo : accroche-consigne visible à l'image 0, vrais écrans, retour immédiat (score/verdict), 3 manches dont une piège, fin sur l'accueil BLIZ + « T'as eu combien ? » + nom du jeu. Pas de voix (isAigc=false). 1er : outils/duel/render_duel.py (Duel réflexe, « mets pause au vert », compteur ms).
