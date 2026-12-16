@@ -149,3 +149,5 @@ Pré-remplir la conversation pour qu'elle ait l'air réelle dès la 1re image.
 
 ## FORMAT « DÉFI JOUABLE » (14-12, remplace texte + voix)
 Fabio (14-12) : « pas de hook, on comprend pas que c'est un jeu ». Chaque vidéo = un vrai jeu de BLIZ (écrans tirés de /mnt/project-files/matiere-premiere/9x16/par-jeu/) auquel le spectateur joue sur la vidéo : accroche-consigne visible à l'image 0, vrais écrans, retour immédiat (score/verdict), 3 manches dont une piège, fin sur l'accueil BLIZ + « T'as eu combien ? » + nom du jeu. Pas de voix (isAigc=false). 1er : outils/duel/render_duel.py (Duel réflexe, « mets pause au vert », compteur ms).
+- Tests hebdo (1 par semaine, validés par Fabio avant programmation) :
+  - S51 (19-12) : « 4 jeux pour réveiller une soirée morte » : accroche en 1 s, 4 vrais jeux filmés (Imposteur, Sans le dire, Une 10 mais, Classement) avec la règle en 1 ligne, fin logo BLIZ + « tu lances lequel ? ». outils/quatre/render_quatre.py. Pub de marque (commercialContentOwnBrand=true), pas d'IA.
